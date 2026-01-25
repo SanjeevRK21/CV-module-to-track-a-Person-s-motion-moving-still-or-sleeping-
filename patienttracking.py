@@ -1,4 +1,4 @@
-# this is the extracted code which detects motion and logs it 
+# Initial code to see its functionings, upgrades will be added from next test codes
 
 
 """
